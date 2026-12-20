@@ -1,4 +1,4 @@
-######## Verificación final del Laboratorio 8 · alumno E044 · 2026-12-20 19:18
+######## Verificación final del Laboratorio 8 · alumno E044 · 2026-12-20 19:27
 == Parte A · Punto de partida ==
   [OK]    ESTUDIANTE=E044 en config/.env
   [OK]    CDB abierta (READWRITE)
@@ -35,11 +35,10 @@
   [FALLO] hay archivos de la base o trazas en Git  -> repasa .gitignore
   [OK]    código de alumno E044 en config/.env
   [OK]    docs/bitacora/lab8-ia.md con 1 entrada(s) declarada(s)
-  [FALLO] docs/bitacora/lab8-ia.md, entrada 1: campos vacíos (evidencia)  -> D3 (−0,5 por entrada)
   [OK]    primera línea: «He leído la política de uso de IA de la asignatura.»
   [OK]    ningún archivo de agente de IA (.claude/, CLAUDE.md, AGENTS.md, .cursor/…)
   [OK]    ningún commit con firma o coautor de IA (lab7-final..HEAD)
   [OK]    respuestas sin marcas de texto generado
   [OK]    81 evidencias con tu cabecera (E044) y una sola base de datos
 
-RESULTADO: 2 FALLO(S). Corrige antes de abrir el PR.
+RESULTADO: 1 FALLO(S). Corrige antes de abrir el PR.
