@@ -1,0 +1,16 @@
+== EVIDENCIA alumno=E044 hora=2026-12-10T17:20:53Z origen=t8/C03_solucionar
+== EVIDENCIA contenedor=5efcfe9b5bf7 dbid=1509902213 arranque=2026-12-10T16:25:33 scn=4655447
+
+==================== C03 · solucionar · el índice que falta ====================
+  0.0       -- 1) Lo urgente: se terminan las dos sesiones (la baja se relanza después; la cafetería reintenta su apunte)
+  2.2       -- 2) La causa: CREATE INDEX ... ONLINE (no impide el DML mientras se construye)
+  2.5  DBA | SQL> SET TIMING ON
+  2.5  DBA | SQL> CREATE INDEX u8.ix_mov_cuenta ON u8.movimiento (id_cuenta) ONLINE;
+  4.3  DBA | Index created.
+  4.3  DBA | Elapsed: 00:00:01.83
+  4.3  DBA | SQL> SET TIMING OFF
+  4.3  DBA | SQL> SELECT index_name, column_name, column_position FROM dba_ind_columns WHERE index_owner = 'U8' AND index_name = 'IX_MOV_CUENTA';
+  4.4  DBA | INDEX_NAME       COLUMN_NAME      COLUMN_POSITION
+  4.4  DBA | ---------------- ---------------- ---------------
+  4.4  DBA | IX_MOV_CUENTA    ID_CUENTA                      1
+  4.4  DBA | 1 row selected.

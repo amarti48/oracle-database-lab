@@ -1,0 +1,8 @@
+== EVIDENCIA alumno=E044 hora=2026-12-20T17:35:10Z origen=t8/INC-804_verificar
+== EVIDENCIA contenedor=5efcfe9b5bf7 dbid=1509902213 arranque=2026-12-20T17:30:52 scn=7761210
+== INC-804 · verificar · alumno E044 · semilla 44
+OK    Incidente INC-804 roto para E044 (semilla 44) el 2026-12-16 16:57 · informes de hasta 24 min
+    25.5  R   | INFORME OK: 200000 filas leídas
+OK    el informe de cierre termina con los lotes en marcha
+OK    UNDO_RETENTION = 1800 s, al menos los 24 min de los informes
+OK    el undo de la PDB puede crecer (AUTOEXTENSIBLE) (1)
